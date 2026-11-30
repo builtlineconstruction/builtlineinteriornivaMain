@@ -52,7 +52,7 @@ const blogs = [
         title: "Wardrobe Design Ideas",
          category: "bedroom",
         slug: "wardrobe-design",
-       image:  "static/images/wordrode.webp",
+       image:  "static/images/wardrode3.webp",
         desc: "Functional wardrobe design ideas with smart storage solutions."
     },
     {
@@ -221,7 +221,7 @@ const blogDetails = [
   {
     slug: "wardrobe-design",
     title: "Wardrobe Design Ideas",
-    image: "static/images/wordrode.webp",
+    image: "static/images/wardrode3.webp",
     content: `
       <h2>Wardrobe Design</h2>
       <p>Wardrobes should be functional and stylish.</p>

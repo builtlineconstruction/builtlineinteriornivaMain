@@ -444,9 +444,20 @@
     .team-section{
       flex-direction: column;
     }
-   
-   
+    .team-container{
+      margin: 10px;
+    }
+    .card-info{
+      flex-direction: column;
+    }
+   .ceo-container{
+    flex-direction: column;
+    padding: 10px;
+   }
+   .ceo-image{
+    width: 100%;
 
+   }
     /* Modal center fix */
     .modal {
         padding: 15px;
@@ -554,9 +565,14 @@
     display: grid;
     grid-template-columns: 1fr;
     height: fit-content;
-  }
-  .ceo-text{
     width: 100%;
+   
+  }
+  .ceo-profile-text{
+    width: 100%;
+  }
+  .ceo-profile-text p{
+    font-size: 15px;
   }
   .profile-ceo-image{
   width: 340px;
@@ -570,7 +586,35 @@
 }
 .ceo-text b{
   font-size: 20px;
-  
+
+}
+.profile-content{
+  margin: 0;
+  padding: 10px;  
+}
+.vm-content{
+  display: grid;
+  grid-template-columns: 1fr;
+ 
+}
+.vm-box{
+ margin-top: 20px;
+}
+.vm-box p{
+  font-size: 15px;
+}
+.profile-about-stats{
+  flex-direction: column;
+}
+.approach-container{
+  display: grid;
+  grid-template-columns: 1fr;
+}
+.site-engineer-wrapper{
+  flex-direction: column;
+}
+.stat-card{
+  width: 100%;
 }
 
 }
